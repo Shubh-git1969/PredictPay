@@ -1,0 +1,5 @@
+.idea/
+backend_api/venv/
+backend_api/__pycache__/
+*.db
+serviceAccountKey.json

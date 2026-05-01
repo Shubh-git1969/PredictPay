@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "201548162762",
+    "project_id": "predictpay-4c7ae",
+    "storage_bucket": "predictpay-4c7ae.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:201548162762:android:44e013531afd76535d7633",
+        "android_client_info": {
+          "package_name": "com.example.predictpay"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDSAAhCYgSV7zaoR85A1IjrpgEAgzGObAI"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
